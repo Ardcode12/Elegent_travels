@@ -250,8 +250,8 @@ if (!isset($_SESSION['email'])) {
   <?php endif; ?>
   <button onclick="location.href='reservations.php'">Reservations</button>
 </div>
-
-
+<!-- 
+Hello -->
   <div class="header-content">
     <h1>Welcome to ElegantTravels</h1>
     <p>Your gateway to amazing travel experiences</p>
